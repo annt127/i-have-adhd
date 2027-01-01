@@ -118,6 +118,8 @@ new conversation. To keep the imported copy for later, choose **Disable** instea
 <details>
 <summary><strong>Claude Code</strong></summary>
 
+On a Mac? Follow the [step-by-step checklist](.github/install/claude-code-mac.md): one action per step, with what you should see.
+
 ### Install
 
 ```bash
